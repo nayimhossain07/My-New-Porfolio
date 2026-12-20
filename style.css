@@ -73,9 +73,6 @@ button:hover {
   border: 4px solid #00aaff;
   box-shadow: 0 0 30px #00aaff;
 }
-  border-radius: 15px;
-  box-shadow: 0 0 40px rgba(0,170,255,0.5);
-}
 
 /* PORTFOLIO */
 .portfolio {
@@ -140,4 +137,94 @@ html {
 .whatsapp-btn:hover {
     transform: scale(1.05);
     box-shadow: 0 0 15px #00c6ff;
+}
+
+/* NAV LINKS */
+nav a {
+  color: white;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #00aaff;
+}
+
+/* ABOUT + SERVICES */
+.about, .services {
+  padding: 50px 60px;
+  text-align: center;
+}
+.about p {
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+  text-align: left;
+}
+.service-card {
+  background: #0d1526;
+  border: 1px solid rgba(0,170,255,0.35);
+  border-radius: 14px;
+  padding: 20px;
+  transition: 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(0,170,255,0.45);
+}
+.service-card p {
+  opacity: 0.85;
+}
+.service-card a {
+  color: #00c6ff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* SOCIAL + FOOTER */
+.social-links {
+  margin-top: 22px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.social-links a {
+  color: #00aaff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.social-links a:hover {
+  color: #00ffff;
+}
+footer {
+  padding: 22px;
+  text-align: center;
+  border-top: 1px solid rgba(0,170,255,0.25);
+  opacity: 0.75;
+  font-size: 14px;
+}
+
+@media(max-width: 800px){
+  nav {
+    padding: 16px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  nav ul {
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  .about, .services, .portfolio {
+    padding: 40px 20px;
+  }
+  .hero {
+    padding: 40px 20px;
+  }
 }
