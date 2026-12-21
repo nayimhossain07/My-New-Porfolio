@@ -228,3 +228,23 @@ footer {
     padding: 40px 20px;
   }
 }
+
+/* SERVICE IMAGES + MOBILE FIX */
+.service-card { padding: 0; overflow: hidden; }
+.service-card h3, .service-card p, .service-card a { margin-left: 20px; margin-right: 20px; }
+.service-card a { display: inline-block; margin-bottom: 20px; }
+.service-img { width: 100%; height: 180px; object-fit: cover; display: block; }
+img { max-width: 100%; }
+@media(max-width: 800px){
+  body { overflow-x: hidden; }
+  nav { flex-direction: column; align-items: center; text-align: center; }
+  nav ul { justify-content: center; margin: 0; }
+  .logo img { width: 100px; }
+  .hero { flex-direction: column; text-align: center; gap: 10px; }
+  .left { max-width: 100%; }
+  .right img { width: 220px; height: 220px; margin-top: 16px; }
+  h1 { font-size: 28px; line-height: 1.25; }
+  .service-grid, .grid { grid-template-columns: 1fr; }
+  .service-img { height: 200px; }
+  .contact { padding: 36px 18px; word-break: break-word; }
+}
